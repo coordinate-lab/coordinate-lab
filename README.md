@@ -16,17 +16,17 @@
 
 ## 公开项目 · SELECTED WORK
 
-### 01 · [QIFEI Proposal Skill](https://github.com/chenxupeng1990-eng/qifei-proposal-skill)
+### 01 · [QIFEI Proposal Skill](https://github.com/coordinate-lab/qifei-proposal-skill)
 
-把分散的想法与资料推进成可评审、可修改、可交付的提案：从策略主轴、视觉方向与逐页制作，到质量检查和 PPTX / PDF 导出。适合需要把内容、设计与交付连成一条工作流的团队。**入口：**[阅读项目说明与“三分钟开始”](https://github.com/chenxupeng1990-eng/qifei-proposal-skill#三分钟开始)。
+把分散的想法与资料推进成可评审、可修改、可交付的提案：从策略主轴、视觉方向与逐页制作，到质量检查和 PPTX / PDF 导出。适合需要把内容、设计与交付连成一条工作流的团队。**入口：**[阅读项目说明与“三分钟开始”](https://github.com/coordinate-lab/qifei-proposal-skill#三分钟开始)。
 
-### 02 · [Creative Taste Orchestrator](https://github.com/chenxupeng1990-eng/creative-taste-orchestrator)
+### 02 · [Creative Taste Orchestrator](https://github.com/coordinate-lab/creative-taste-orchestrator)
 
-把创意判断接到真实制作：比较可见的样张，记录选择依据，再让反馈进入下一轮实现。适合在网页、视频和品牌视觉工作中反复做方向选择的创作者与团队。**入口：**[从项目 README 的制作路线开始](https://github.com/chenxupeng1990-eng/creative-taste-orchestrator#production-not-more-adjectives)。
+把创意判断接到真实制作：比较可见的样张，记录选择依据，再让反馈进入下一轮实现。适合在网页、视频和品牌视觉工作中反复做方向选择的创作者与团队。**入口：**[从项目 README 的制作路线开始](https://github.com/coordinate-lab/creative-taste-orchestrator#production-not-more-adjectives)。
 
-### 03 · [AI Work Discovery](https://github.com/chenxupeng1990-eng/ai-work-discovery)
+### 03 · [AI Work Discovery](https://github.com/coordinate-lab/ai-work-discovery)
 
-为工具、案例和方法建立持续更新的内容流程：收集线索，生成 AI 草稿，由人核查，再决定公开发布。适合需要维护内容库、同时守住事实与发布边界的团队。**入口：**[阅读内容运营手册](https://github.com/chenxupeng1990-eng/ai-work-discovery/blob/main/docs/content-operations.md)。
+为工具、案例和方法建立持续更新的内容流程：收集线索，生成 AI 草稿，由人核查，再决定公开发布。适合需要维护内容库、同时守住事实与发布边界的团队。**入口：**[阅读内容运营手册](https://github.com/coordinate-lab/ai-work-discovery/blob/main/docs/content-operations.md)。
 
 ---
 
